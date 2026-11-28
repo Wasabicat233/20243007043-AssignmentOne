@@ -2,4 +2,8 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="page_bg_light_pink">#FFF8FA</color>
+    <color name="button_bg_light_gray">#E0E0E0</color>
+    <color name="banner_text_white">#FFFFFF</color>
+    <color name="btn_text_black">#000000</color>
 </resources>
