@@ -6,4 +6,6 @@
     <color name="button_bg_light_gray">#E0E0E0</color>
     <color name="banner_text_white">#FFFFFF</color>
     <color name="btn_text_black">#000000</color>
+    <color name="green">#1B5E20</color>
+    <color name="light_green">#66BB6A</color>
 </resources>

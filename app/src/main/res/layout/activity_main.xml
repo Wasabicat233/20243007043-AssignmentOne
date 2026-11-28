@@ -32,141 +32,149 @@
     </FrameLayout>
 
     <LinearLayout
-        android:id="@+id/ll_row1"
+        android:id="@+id/ll_button_container"
+        android:background="@color/green"
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_weight="1"
-        android:orientation="horizontal"
-        android:baselineAligned="false">
+        android:layout_weight="2"
+        android:orientation="vertical">
 
         <LinearLayout
-            android:id="@+id/ll_facilities"
-            android:layout_width="0dp"
-            android:layout_height="match_parent"
+            android:id="@+id/ll_row1"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
             android:layout_weight="1"
-            android:gravity="center"
-            android:orientation="vertical"
-            android:padding="@dimen/padding_normal">
+            android:orientation="horizontal"
+            android:baselineAligned="false">
 
-            <ImageButton
-                android:id="@+id/ib_facilities"
-                android:layout_width="match_parent"
-                android:layout_height="0dp"
+            <LinearLayout
+                android:id="@+id/ll_facilities"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
                 android:layout_weight="1"
-                android:padding="0dp"
-                android:background="@color/button_bg_light_gray"
-                android:src="@drawable/img_btn_facilities"
-                android:scaleType="centerInside"
-                android:contentDescription="@string/desc_facilities"/>
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="@dimen/padding_normal">
 
-            <TextView
-                android:id="@+id/tv_facilities"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/facilities"
-                android:textSize="@dimen/btn_text_size"
-                android:textColor="@color/btn_text_black"
-                android:layout_marginTop="@dimen/margin_small"/>
+                <ImageButton
+                    android:id="@+id/ib_facilities"
+                    android:background="@drawable/button_selector"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:padding="0dp"
+                    android:src="@drawable/img_btn_facilities"
+                    android:scaleType="centerInside"
+                    android:contentDescription="@string/desc_facilities" />
+
+                <TextView
+                    android:id="@+id/tv_facilities"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/facilities"
+                    android:textSize="@dimen/btn_text_size"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="@dimen/margin_small"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/ll_events"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="@dimen/padding_normal">
+
+                <ImageButton
+                    android:id="@+id/ib_events"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:padding="0dp"
+                    android:background="@drawable/button_selector"
+                    android:src="@drawable/img_btn_events"
+                    android:scaleType="centerInside"
+                    android:contentDescription="@string/desc_events"/>
+
+                <TextView
+                    android:id="@+id/tv_events"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/events"
+                    android:textSize="@dimen/btn_text_size"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="@dimen/margin_small"/>
+            </LinearLayout>
         </LinearLayout>
 
         <LinearLayout
-            android:id="@+id/ll_events"
-            android:layout_width="0dp"
-            android:layout_height="match_parent"
+            android:id="@+id/ll_row2"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
             android:layout_weight="1"
-            android:gravity="center"
-            android:orientation="vertical"
-            android:padding="@dimen/padding_normal">
+            android:orientation="horizontal"
+            android:baselineAligned="false">
 
-            <ImageButton
-                android:id="@+id/ib_events"
-                android:layout_width="match_parent"
-                android:layout_height="0dp"
+            <LinearLayout
+                android:id="@+id/ll_clubs"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
                 android:layout_weight="1"
-                android:padding="0dp"
-                android:background="@color/button_bg_light_gray"
-                android:src="@drawable/img_btn_events"
-                android:scaleType="centerInside"
-                android:contentDescription="@string/desc_events"/>
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="@dimen/padding_normal">
 
-            <TextView
-                android:id="@+id/tv_events"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/events"
-                android:textSize="@dimen/btn_text_size"
-                android:textColor="@color/btn_text_black"
-                android:layout_marginTop="@dimen/margin_small"/>
-        </LinearLayout>
-    </LinearLayout>
+                <ImageButton
+                    android:id="@+id/ib_clubs"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:padding="0dp"
+                    android:background="@drawable/button_selector"
+                    android:src="@drawable/img_btn_clubs"
+                    android:scaleType="centerInside"
+                    android:contentDescription="@string/desc_clubs"/>
 
-    <!-- 第二行按钮：Clubs + Support -->
-    <LinearLayout
-        android:id="@+id/ll_row2"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
-        android:orientation="horizontal"
-        android:baselineAligned="false">
+                <TextView
+                    android:id="@+id/tv_clubs"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/clubs"
+                    android:textSize="@dimen/btn_text_size"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="@dimen/margin_small"/>
+            </LinearLayout>
 
-        <LinearLayout
-            android:id="@+id/ll_clubs"
-            android:layout_width="0dp"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:gravity="center"
-            android:orientation="vertical"
-            android:padding="@dimen/padding_normal">
-
-            <ImageButton
-                android:id="@+id/ib_clubs"
-                android:layout_width="match_parent"
-                android:layout_height="0dp"
+            <LinearLayout
+                android:id="@+id/ll_support"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
                 android:layout_weight="1"
-                android:padding="0dp"
-                android:background="@color/button_bg_light_gray"
-                android:src="@drawable/img_btn_clubs"
-                android:scaleType="centerInside"
-                android:contentDescription="@string/desc_clubs"/>
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="@dimen/padding_normal">
 
-            <TextView
-                android:id="@+id/tv_clubs"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/clubs"
-                android:textSize="@dimen/btn_text_size"
-                android:textColor="@color/btn_text_black"
-                android:layout_marginTop="@dimen/margin_small"/>
-        </LinearLayout>
+                <ImageButton
+                    android:id="@+id/ib_support"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:padding="0dp"
+                    android:background="@drawable/button_selector"
+                    android:src="@drawable/img_btn_support"
+                    android:scaleType="centerInside"
+                    android:contentDescription="@string/desc_support"/>
 
-        <LinearLayout
-            android:id="@+id/ll_support"
-            android:layout_width="0dp"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:gravity="center"
-            android:orientation="vertical"
-            android:padding="@dimen/padding_normal">
-
-            <ImageButton
-                android:id="@+id/ib_support"
-                android:layout_width="match_parent"
-                android:layout_height="0dp"
-                android:layout_weight="1"
-                android:padding="0dp"
-                android:background="@color/button_bg_light_gray"
-                android:src="@drawable/img_btn_support"
-                android:scaleType="centerInside"
-                android:contentDescription="@string/desc_support"/>
-
-            <TextView
-                android:id="@+id/tv_support"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/support"
-                android:textSize="@dimen/btn_text_size"
-                android:textColor="@color/btn_text_black"
-                android:layout_marginTop="@dimen/margin_small"/>
+                <TextView
+                    android:id="@+id/tv_support"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/support"
+                    android:textSize="@dimen/btn_text_size"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="@dimen/margin_small"/>
+            </LinearLayout>
         </LinearLayout>
     </LinearLayout>
 
