@@ -8,10 +8,15 @@ University of Waikato</string>
     <string name="events">Events</string>
     <string name="clubs">Clubs</string>
     <string name="support">Support</string>
+
     <string name="desc_banner">University of Waikato campus banner image</string>
     <string name="desc_facilities">Facilities icon</string>
     <string name="desc_events">Events icon</string>
     <string name="desc_clubs">Clubs icon</string>
     <string name="desc_support">Support icon</string>
+
+    <string name="temp_detail_title">Facilities</string>
+    <string name="temp_sub_title">This is a title</string>
+    <string name="temp_detail_content">This is content</string>
 
 </resources>
