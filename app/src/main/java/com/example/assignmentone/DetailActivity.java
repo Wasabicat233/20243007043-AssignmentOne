@@ -1,6 +1,7 @@
 package com.example.assignmentone;
 
 import android.os.Bundle;
+import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -20,5 +21,8 @@ public class DetailActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+        int itemId = getIntent().getIntExtra(MainActivity.EXTRA_ITEM_ID, -1);
+        Toast.makeText(this, "Received id: " + itemId, Toast.LENGTH_SHORT).show();
+
     }
 }
