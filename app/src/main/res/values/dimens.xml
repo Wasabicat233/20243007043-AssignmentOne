@@ -6,6 +6,6 @@
     <dimen name="margin_small">4dp</dimen>
     <dimen name="detail_icon_size">160dp</dimen>
     <dimen name="detail_heading_size">34sp</dimen>
-    <dimen name="subtitle_text_size">22sp</dimen>
+    <dimen name="subtitle_text_size">18sp</dimen>
     <dimen name="body_text_size">16sp</dimen>
 </resources>
