@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Main activity layout, contains top banner and 2‑row button grid -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/main"
     android:layout_width="match_parent"
@@ -7,12 +8,14 @@
     android:background="@color/page_bg_light_pink"
     android:fitsSystemWindows="true">
 
+    <!-- Top banner section: background image + centered welcome text -->
     <FrameLayout
         android:id="@+id/fl_banner"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="2">
 
+        <!-- Banner background image -->
         <ImageView
             android:id="@+id/iv_banner"
             android:layout_width="match_parent"
@@ -21,6 +24,7 @@
             android:scaleType="centerCrop"
             android:contentDescription="@string/desc_banner"/>
 
+        <!-- Centered main title over banner image -->
         <TextView
             android:id="@+id/tv_title"
             android:layout_width="match_parent"
@@ -31,6 +35,7 @@
             android:gravity="center"/>
     </FrameLayout>
 
+    <!-- Container for four navigation buttons, split into two horizontal rows -->
     <LinearLayout
         android:id="@+id/ll_button_container"
         android:background="@color/green"
@@ -39,6 +44,7 @@
         android:layout_weight="2"
         android:orientation="vertical">
 
+        <!-- First row: Facilities and Events buttons -->
         <LinearLayout
             android:id="@+id/ll_row1"
             android:layout_width="match_parent"
@@ -47,6 +53,7 @@
             android:orientation="horizontal"
             android:baselineAligned="false">
 
+            <!-- Facilities button item: icon + label text -->
             <LinearLayout
                 android:id="@+id/ll_facilities"
                 android:layout_width="0dp"
@@ -78,6 +85,7 @@
                     android:layout_marginTop="@dimen/margin_small"/>
             </LinearLayout>
 
+            <!-- Events button item: icon + label text -->
             <LinearLayout
                 android:id="@+id/ll_events"
                 android:layout_width="0dp"
@@ -110,6 +118,7 @@
             </LinearLayout>
         </LinearLayout>
 
+        <!-- Second row: Clubs and Support buttons -->
         <LinearLayout
             android:id="@+id/ll_row2"
             android:layout_width="match_parent"
@@ -118,6 +127,7 @@
             android:orientation="horizontal"
             android:baselineAligned="false">
 
+            <!-- Clubs button item: icon + label text -->
             <LinearLayout
                 android:id="@+id/ll_clubs"
                 android:layout_width="0dp"
@@ -149,6 +159,7 @@
                     android:layout_marginTop="@dimen/margin_small"/>
             </LinearLayout>
 
+            <!-- Support button item: icon + label text -->
             <LinearLayout
                 android:id="@+id/ll_support"
                 android:layout_width="0dp"
