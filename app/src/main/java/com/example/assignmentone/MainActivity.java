@@ -9,6 +9,8 @@ import androidx.core.view.WindowCompat;
 import android.view.View;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
+import android.widget.Toast;
+
 
 public class MainActivity extends AppCompatActivity {
     @Override
@@ -33,5 +35,17 @@ public class MainActivity extends AppCompatActivity {
 
             return insets;
             });
+    }
+    public void onFacilitiesClick(View view) {
+        Toast.makeText(this, "Facilities clicked", Toast.LENGTH_SHORT).show();
+    }
+    public void onEventsClick(View view) {
+        Toast.makeText(this, "Events clicked", Toast.LENGTH_SHORT).show();
+    }
+    public void onClubsClick(View view) {
+        Toast.makeText(this, "Clubs clicked", Toast.LENGTH_SHORT).show();
+    }
+    public void onSupportClick(View view) {
+        Toast.makeText(this, "Support clicked", Toast.LENGTH_SHORT).show();
     }
 }
